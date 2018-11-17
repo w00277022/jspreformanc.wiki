@@ -12,21 +12,37 @@ performance.timing属性介绍
 属性说明：
 
 navigationStart：浏览器处理当前网页的启动时间
+
 fetchStart：浏览器发起http请求读取文档的毫秒时间戳。
+
 domainLookupStart：域名查询开始时的时间戳。
+
 domainLookupEnd：域名查询结束时的时间戳。
+
 connectStart：http请求开始向服务器发送的时间戳。
+
 connectEnd：浏览器与服务器连接建立（握手和认证过程结束）的毫秒时间戳。
+
 requestStart：浏览器向服务器发出http请求时的时间戳。或者开始读取本地缓存时。
+
 responseStart：浏览器从服务器（或读取本地缓存）收到第一个字节时的时间戳。
+
 responseEnd：浏览器从服务器收到最后一个字节时的毫秒时间戳。
+
 domLoading：浏览器开始解析网页DOM结构的时间。
+
 domInteractive：网页dom树创建完成，开始加载内嵌资源的时间。
+
 domContentLoadedEventStart：网页DOMContentLoaded事件发生时的时间戳。
+
 domContentLoadedEventEnd：网页所有需要执行的脚本执行完成时的时间，domReady的时间。
+
 domComplete：网页dom结构生成时的时间戳。
+
 loadEventStart：当前网页load事件的回调函数开始执行的时间戳。
+
 loadEventEnd：当前网页load事件的回调函数结束运行时的时间戳。
+
  
 性能数据分析
 1.DNS寻址时间：t.domainLookupEnd - t.domainLookupStart。
